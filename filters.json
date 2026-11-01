@@ -249,6 +249,42 @@
     {
       "keyword": "lige",
       "exceptions": []
+    },
+    {
+      "keyword": "Beverley Hills Polo Club",
+      "exceptions": []
+    },
+    {
+      "keywork": "Caribbean Joe",
+      "exceptions": []
+    },
+    {
+      "keyword": "Stuhrling",
+      "exceptions": []
+    },
+    {
+      "keyword": "Steve Madden",
+      "exceptions": []
+    },
+    {
+      "keyword": "Van Heusen",
+      "exceptions": []
+    },
+    {
+      "keyword": "Smith and Wesson",
+      "exceptions": []
+    },
+    {
+      "keyword": "Smith & Wesson",
+      "exceptions": []
+    },
+    {
+      "keyword": "Calvin Klein",
+      "exceptions": []
+    },
+    {
+      "keyword": "Biden",
+      "exceptions": []
     }
 	]
 }
