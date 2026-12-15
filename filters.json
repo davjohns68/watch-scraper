@@ -285,6 +285,14 @@
     {
       "keyword": "Biden",
       "exceptions": []
+    },
+    {
+      "keyword": "Timex",
+      "exceptions": []
+    },
+    {
+      "keyword": "Olevs",
+      "exceptions": []
     }
 	]
 }
